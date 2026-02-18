@@ -1,0 +1,12 @@
+{
+  "tools": [
+    {
+      "type": "internal",
+      "name": "analyze_csv",
+      "parameters": {
+        "file_id": "2164ce72-b7bd-4568-80bf-95c7c1aafd98"
+      }
+    }
+  ],
+  "stream": true
+}

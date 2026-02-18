@@ -1,0 +1,11 @@
+{
+  "input": "Return JSON with name Alice",
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "name": { "type": "string" }
+    },
+    "required": ["name"]
+  },
+  "stream": true
+}
